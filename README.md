@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/mideyy7/leetcode/tree/main/0016-3sum-closest/) | Medium |
+| [0041-first-missing-positive](https://github.com/mideyy7/leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/mideyy7/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
@@ -96,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0041-first-missing-positive](https://github.com/mideyy7/leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 ## Design
 | Problem Name | Difficulty |
