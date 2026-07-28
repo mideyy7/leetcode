@@ -11,8 +11,7 @@ public:
         int n = s.size();
         string first_half = s.substr(0, n / 2);
         sort(first_half.begin(), first_half.end());
-        string  second = first_half;
-        reverse(second.begin(), second.end());
+        string second = string(first_half.rbegin(), first_half.rend());
         if (n % 2 == 0) return first_half + second;
         return first_half + s[n / 2] + second;
     }
