@@ -14,11 +14,11 @@ public:
             return;
         }
 
-        for (int len = 1; index + len <= s.size(); len++) {
-            string a = s.substr(index,len);
+        for (int j = index; j < s.size(); j++) {
+            string a = s.substr(index,j - index + 1);
             if (!valid(a)) continue;
             current.push_back(a);
-            solve(index + len, s, current, result);
+            solve(j + 1, s, current, result);
             current.pop_back();
         }
     }
