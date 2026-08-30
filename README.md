@@ -50,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/mideyy7/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/mideyy7/leetcode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/mideyy7/leetcode/tree/main/0047-permutations-ii/) | Medium |
+| [0051-n-queens](https://github.com/mideyy7/leetcode/tree/main/0051-n-queens/) | Hard |
 | [0380-insert-delete-getrandom-o1](https://github.com/mideyy7/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/mideyy7/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -207,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0040-combination-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/mideyy7/leetcode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/mideyy7/leetcode/tree/main/0047-permutations-ii/) | Medium |
+| [0051-n-queens](https://github.com/mideyy7/leetcode/tree/main/0051-n-queens/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -240,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/mideyy7/leetcode/tree/main/0037-sudoku-solver/) | Hard |
+| [0051-n-queens](https://github.com/mideyy7/leetcode/tree/main/0051-n-queens/) | Hard |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
