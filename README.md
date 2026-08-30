@@ -54,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0051-n-queens](https://github.com/mideyy7/leetcode/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/mideyy7/leetcode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
+| [0090-subsets-ii](https://github.com/mideyy7/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/mideyy7/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/mideyy7/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -218,6 +219,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0077-combinations](https://github.com/mideyy7/leetcode/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/mideyy7/leetcode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
+| [0090-subsets-ii](https://github.com/mideyy7/leetcode/tree/main/0090-subsets-ii/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,6 +229,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0067-add-binary](https://github.com/mideyy7/leetcode/tree/main/0067-add-binary/) | Easy |
 | [0078-subsets](https://github.com/mideyy7/leetcode/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/mideyy7/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0389-find-the-difference](https://github.com/mideyy7/leetcode/tree/main/0389-find-the-difference/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
