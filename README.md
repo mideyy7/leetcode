@@ -50,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/mideyy7/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mideyy7/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0035-search-insert-position](https://github.com/mideyy7/leetcode/tree/main/0035-search-insert-position/) | Easy |
 | [0037-sudoku-solver](https://github.com/mideyy7/leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/mideyy7/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
@@ -302,6 +303,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/mideyy7/leetcode/tree/main/0035-search-insert-position/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
