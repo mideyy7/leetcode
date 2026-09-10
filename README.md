@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/mideyy7/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/mideyy7/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/mideyy7/leetcode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/mideyy7/leetcode/tree/main/0090-subsets-ii/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0380-insert-delete-getrandom-o1](https://github.com/mideyy7/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/mideyy7/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -105,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/mideyy7/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/mideyy7/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/mideyy7/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0386-lexicographical-numbers](https://github.com/mideyy7/leetcode/tree/main/0386-lexicographical-numbers/) | Medium |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 ## Binary Tree
@@ -136,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/mideyy7/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/mideyy7/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/mideyy7/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Union-Find
@@ -147,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/mideyy7/leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Sorting
@@ -303,14 +308,21 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/mideyy7/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/mideyy7/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/mideyy7/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/mideyy7/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/mideyy7/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/mideyy7/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/mideyy7/leetcode/tree/main/0207-course-schedule/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 <!---LeetCode Topics End-->
