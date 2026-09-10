@@ -113,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/mideyy7/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0386-lexicographical-numbers](https://github.com/mideyy7/leetcode/tree/main/0386-lexicographical-numbers/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/mideyy7/leetcode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -144,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0210-course-schedule-ii](https://github.com/mideyy7/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/mideyy7/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0797-all-paths-from-source-to-target](https://github.com/mideyy7/leetcode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Union-Find
@@ -256,6 +258,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0113-path-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/mideyy7/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/mideyy7/leetcode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -315,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0210-course-schedule-ii](https://github.com/mideyy7/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/mideyy7/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0797-all-paths-from-source-to-target](https://github.com/mideyy7/leetcode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/mideyy7/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -328,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/mideyy7/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0797-all-paths-from-source-to-target](https://github.com/mideyy7/leetcode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
