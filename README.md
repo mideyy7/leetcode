@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1912-design-movie-rental-system](https://github.com/mideyy7/leetcode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mideyy7/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
+| [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3731-find-missing-elements](https://github.com/mideyy7/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 ## Two Pointers
@@ -139,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0021-merge-two-sorted-lists](https://github.com/mideyy7/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0025-reverse-nodes-in-k-group](https://github.com/mideyy7/leetcode/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0143-reorder-list](https://github.com/mideyy7/leetcode/tree/main/0143-reorder-list/) | Medium |
+| [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -202,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1912-design-movie-rental-system](https://github.com/mideyy7/leetcode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3731-find-missing-elements](https://github.com/mideyy7/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 ## Design
@@ -348,4 +351,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1042-flower-planting-with-no-adjacent](https://github.com/mideyy7/leetcode/tree/main/1042-flower-planting-with-no-adjacent/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 <!---LeetCode Topics End-->
