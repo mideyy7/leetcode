@@ -1,32 +1,32 @@
 class Solution {
-private:
-    int n;
-    vector<int> visited;
 public:
     int totalNumbers(vector<int>& digits) {
-        sort(digits.begin(), digits.end());
-        visited.assign(digits.size(), 0);
-        n = digits.size();
-        int result = 0;
-        solve(0, INT_MAX, result, digits);
-        return result;   
-    }
+        int freq[10] = {0};
+        for (int digit : digits) freq[digit]++;
+        int count = 0;
 
-
-    void solve (int count, int prev, int& result, vector<int>& digits ) {
-        if (count == 3) {
-            if (prev % 2 == 0) {
-                result++;
+        int need[10] = {0};
+        for (int i =1; i <= 9; i++) {
+            need[i]++;
+            for (int j = 0; j <= 9; j++) {
+                need[j]++;
+                for (int k = 0; k <= 8; k+=2) {
+                    need[k]++;
+                    bool valid = true;
+                    for (int i = 0; i < 10; i++) {
+                        if (need[i] > freq[i]) {
+                            valid = false;
+                            break;
+                        }
+                    }
+                    if (valid) count++;
+                    need[k]--;
+                }
+                need[j]--;
             }
-            return;
+            need[i]--;
         }
-        for (int i = 0; i < n; i++) {
-            if (visited[i]) continue;
-            if (count == 0 && digits[i] == 0) continue;
-            if (i > 0 && digits[i] == digits[i - 1] && !visited[i - 1]) continue;
-            visited[i] = 1;
-            solve(count + 1, digits[i], result, digits);
-            visited[i] = 0;
-        }
+        return count;
+      
     }
 };
