@@ -49,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/mideyy7/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0016-3sum-closest](https://github.com/mideyy7/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mideyy7/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0035-search-insert-position](https://github.com/mideyy7/leetcode/tree/main/0035-search-insert-position/) | Easy |
@@ -206,6 +207,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/mideyy7/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0037-sudoku-solver](https://github.com/mideyy7/leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0041-first-missing-positive](https://github.com/mideyy7/leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0133-clone-graph](https://github.com/mideyy7/leetcode/tree/main/0133-clone-graph/) | Medium |
