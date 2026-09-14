@@ -203,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/mideyy7/leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0009-palindrome-number](https://github.com/mideyy7/leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0066-plus-one](https://github.com/mideyy7/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/mideyy7/leetcode/tree/main/0067-add-binary/) | Easy |
 | [0263-ugly-number](https://github.com/mideyy7/leetcode/tree/main/0263-ugly-number/) | Easy |
