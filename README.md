@@ -114,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0113-path-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mideyy7/leetcode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -130,6 +131,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0386-lexicographical-numbers](https://github.com/mideyy7/leetcode/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0399-evaluate-division](https://github.com/mideyy7/leetcode/tree/main/0399-evaluate-division/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [0547-number-of-provinces](https://github.com/mideyy7/leetcode/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/mideyy7/leetcode/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
@@ -146,6 +148,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0113-path-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mideyy7/leetcode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
