@@ -90,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3731-find-missing-elements](https://github.com/mideyy7/leetcode/tree/main/3731-find-missing-elements/) | Easy |
+| [3898-find-the-degree-of-each-vertex](https://github.com/mideyy7/leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/mideyy7/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/mideyy7/leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Two Pointers
@@ -220,6 +221,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
+| [3898-find-the-degree-of-each-vertex](https://github.com/mideyy7/leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -401,6 +403,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1319-number-of-operations-to-make-network-connected](https://github.com/mideyy7/leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/mideyy7/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/mideyy7/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [3898-find-the-degree-of-each-vertex](https://github.com/mideyy7/leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
