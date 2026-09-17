@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/mideyy7/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/mideyy7/leetcode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
+| [0088-merge-sorted-array](https://github.com/mideyy7/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/mideyy7/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mideyy7/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
@@ -104,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mideyy7/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mideyy7/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0042-trapping-rain-water](https://github.com/mideyy7/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0088-merge-sorted-array](https://github.com/mideyy7/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0143-reorder-list](https://github.com/mideyy7/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0881-boats-to-save-people](https://github.com/mideyy7/leetcode/tree/main/0881-boats-to-save-people/) | Medium |
 ## Monotonic Stack
@@ -236,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/mideyy7/leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/mideyy7/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0047-permutations-ii](https://github.com/mideyy7/leetcode/tree/main/0047-permutations-ii/) | Medium |
+| [0088-merge-sorted-array](https://github.com/mideyy7/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0389-find-the-difference](https://github.com/mideyy7/leetcode/tree/main/0389-find-the-difference/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0769-max-chunks-to-make-sorted](https://github.com/mideyy7/leetcode/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
