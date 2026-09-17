@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0384-shuffle-an-array](https://github.com/mideyy7/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0399-evaluate-division](https://github.com/mideyy7/leetcode/tree/main/0399-evaluate-division/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0769-max-chunks-to-make-sorted](https://github.com/mideyy7/leetcode/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0881-boats-to-save-people](https://github.com/mideyy7/leetcode/tree/main/0881-boats-to-save-people/) | Medium |
 | [0997-find-the-town-judge](https://github.com/mideyy7/leetcode/tree/main/0997-find-the-town-judge/) | Easy |
@@ -136,6 +137,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [0547-number-of-provinces](https://github.com/mideyy7/leetcode/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/mideyy7/leetcode/tree/main/0684-redundant-connection/) | Medium |
+| [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/mideyy7/leetcode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/mideyy7/leetcode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
@@ -186,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0547-number-of-provinces](https://github.com/mideyy7/leetcode/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/mideyy7/leetcode/tree/main/0684-redundant-connection/) | Medium |
+| [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/mideyy7/leetcode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/mideyy7/leetcode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
@@ -201,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0399-evaluate-division](https://github.com/mideyy7/leetcode/tree/main/0399-evaluate-division/) | Medium |
 | [0547-number-of-provinces](https://github.com/mideyy7/leetcode/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/mideyy7/leetcode/tree/main/0684-redundant-connection/) | Medium |
+| [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/mideyy7/leetcode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/mideyy7/leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -210,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0037-sudoku-solver](https://github.com/mideyy7/leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Sorting
