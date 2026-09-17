@@ -116,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mideyy7/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
+| [0100-same-tree](https://github.com/mideyy7/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0113-path-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mideyy7/leetcode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
@@ -127,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/mideyy7/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0100-same-tree](https://github.com/mideyy7/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0113-path-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mideyy7/leetcode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0133-clone-graph](https://github.com/mideyy7/leetcode/tree/main/0133-clone-graph/) | Medium |
@@ -157,6 +159,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mideyy7/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
+| [0100-same-tree](https://github.com/mideyy7/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0113-path-sum-ii](https://github.com/mideyy7/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mideyy7/leetcode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
@@ -184,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/mideyy7/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0133-clone-graph](https://github.com/mideyy7/leetcode/tree/main/0133-clone-graph/) | Medium |
 | [0207-course-schedule](https://github.com/mideyy7/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/mideyy7/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
