@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0131-palindrome-partitioning](https://github.com/mideyy7/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/mideyy7/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/mideyy7/leetcode/tree/main/0389-find-the-difference/) | Easy |
+| [0394-decode-string](https://github.com/mideyy7/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0399-evaluate-division](https://github.com/mideyy7/leetcode/tree/main/0399-evaluate-division/) | Medium |
 | [0434-number-of-segments-in-a-string](https://github.com/mideyy7/leetcode/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/mideyy7/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mideyy7/leetcode/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0143-reorder-list](https://github.com/mideyy7/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0155-min-stack](https://github.com/mideyy7/leetcode/tree/main/0155-min-stack/) | Medium |
+| [0394-decode-string](https://github.com/mideyy7/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0769-max-chunks-to-make-sorted](https://github.com/mideyy7/leetcode/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/mideyy7/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Dynamic Programming
@@ -192,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0021-merge-two-sorted-lists](https://github.com/mideyy7/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0025-reverse-nodes-in-k-group](https://github.com/mideyy7/leetcode/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0143-reorder-list](https://github.com/mideyy7/leetcode/tree/main/0143-reorder-list/) | Medium |
+| [0394-decode-string](https://github.com/mideyy7/leetcode/tree/main/0394-decode-string/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
