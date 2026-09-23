@@ -241,6 +241,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1020-number-of-enclaves](https://github.com/mideyy7/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/mideyy7/leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/mideyy7/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [3613-minimize-maximum-component-cost](https://github.com/mideyy7/leetcode/tree/main/3613-minimize-maximum-component-cost/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -270,6 +271,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mideyy7/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/mideyy7/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3613-minimize-maximum-component-cost](https://github.com/mideyy7/leetcode/tree/main/3613-minimize-maximum-component-cost/) | Medium |
 | [3731-find-missing-elements](https://github.com/mideyy7/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -424,6 +426,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0035-search-insert-position](https://github.com/mideyy7/leetcode/tree/main/0035-search-insert-position/) | Easy |
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mideyy7/leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [3613-minimize-maximum-component-cost](https://github.com/mideyy7/leetcode/tree/main/3613-minimize-maximum-component-cost/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -448,6 +451,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1791-find-center-of-star-graph](https://github.com/mideyy7/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/mideyy7/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [3613-minimize-maximum-component-cost](https://github.com/mideyy7/leetcode/tree/main/3613-minimize-maximum-component-cost/) | Medium |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/mideyy7/leetcode/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mideyy7/leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mideyy7/leetcode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
