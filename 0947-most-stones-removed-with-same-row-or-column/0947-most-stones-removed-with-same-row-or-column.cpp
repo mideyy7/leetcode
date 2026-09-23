@@ -57,7 +57,7 @@ public:
             int row = stone[0], col = stone[1];
             used.insert(row);
             used.insert(max_row + col + 1);
-            dsu.union_by_rank(row, max_row + col + 1);
+            dsu.union_by_size(row, max_row + col + 1);
         }
 
         int count = 0;
