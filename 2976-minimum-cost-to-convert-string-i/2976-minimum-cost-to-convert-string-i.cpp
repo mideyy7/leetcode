@@ -20,8 +20,7 @@ public:
         */
 
         const int n = 26;
-        const int inf = 1e9;
-        vector<vector<long long>> dist(26, vector<long long>(26, inf));
+        vector<vector<long long>> dist(26, vector<long long>(26, LLONG_MAX));
 
         for (int i = 0; i < n; i++) {
             dist[i][i] = 0;
@@ -35,9 +34,9 @@ public:
 
         for (int k = 0; k < n; k++) {
             for (int i = 0; i < n; i++) {
-                if (dist[i][k] == inf) continue;
+                if (dist[i][k] == LLONG_MAX) continue;
                 for (int j = 0; j < n; j++) {
-                    if (dist[k][j] == inf) continue;
+                    if (dist[k][j] == LLONG_MAX) continue;
                     dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j]);
                 }
             }
@@ -46,7 +45,7 @@ public:
         long long total = 0;
         for (int i = 0; i < source.size(); i++) {
             if (source[i] == target[i]) continue;
-            if (dist[source[i] - 'a'][target[i] - 'a'] == inf) return -1;
+            if (dist[source[i] - 'a'][target[i] - 'a'] == LLONG_MAX) return -1;
             total += dist[source[i] - 'a'][target[i] - 'a'];
         }
         return total;
