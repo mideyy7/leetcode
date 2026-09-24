@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mideyy7/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/mideyy7/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mideyy7/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1514-path-with-maximum-probability](https://github.com/mideyy7/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mideyy7/leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/mideyy7/leetcode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mideyy7/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -356,6 +357,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/mideyy7/leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mideyy7/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1514-path-with-maximum-probability](https://github.com/mideyy7/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/mideyy7/leetcode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/mideyy7/leetcode/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
@@ -488,6 +490,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0997-find-the-town-judge](https://github.com/mideyy7/leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1042-flower-planting-with-no-adjacent](https://github.com/mideyy7/leetcode/tree/main/1042-flower-planting-with-no-adjacent/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/mideyy7/leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/mideyy7/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/mideyy7/leetcode/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/mideyy7/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/mideyy7/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -546,6 +549,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0399-evaluate-division](https://github.com/mideyy7/leetcode/tree/main/0399-evaluate-division/) | Medium |
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/mideyy7/leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/mideyy7/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/mideyy7/leetcode/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mideyy7/leetcode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Bellman–Ford Algorithm
@@ -560,6 +564,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/mideyy7/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
