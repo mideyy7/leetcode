@@ -1,9 +1,13 @@
 class Solution {
 public:
     int leastInterval(vector<char>& tasks, int n) {
-        unordered_map<char, int> mp;
-        for (char task : tasks) {
-            mp[task]++;
+        // unordered_map<char, int> mp;
+        // for (char task : tasks) {
+        //     mp[task]++;
+        // }
+        array<int, 26> mp;
+        for (char c : tasks) {
+            mp[c - 'A']++;
         }
         // min heap of available time and then count
         // keep curr_time
@@ -23,20 +27,21 @@ public:
 
         */
         priority_queue<int, vector<int>> ready;
-        for (auto [key, value] : mp) {
-            ready.push(value);
-        }
-
-        priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>> cooling;
+        for (int i : mp){
+            if (i > 0) ready.push(i);
+        } 
+        queue<pair<int,int>> cooling;
         int time = 0;
         while (!ready.empty() || !cooling.empty()) {
             time++;
             if (!ready.empty()) {
                 int node = ready.top(); ready.pop();
                 if (--node > 0) cooling.push({time + n, node});
+            } else {
+                time = cooling.front().first;
             }
-            if (!cooling.empty() && cooling.top().first == time) {
-                ready.push(cooling.top().second);
+            if (!cooling.empty() && cooling.front().first == time) {
+                ready.push(cooling.front().second);
                 cooling.pop();
             }
         }
