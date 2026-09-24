@@ -17,6 +17,7 @@ public:
 
         while (!pq.empty()) {
             auto [p,n] = pq.top(); pq.pop();
+            if (p < prob[n]) continue;
             if (n == end_node) return p;
             for (auto [nei, wei] : adj[n]) {
                 if (wei * p > prob[nei]) {
