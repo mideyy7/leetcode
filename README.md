@@ -318,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mideyy7/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/mideyy7/leetcode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mideyy7/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/mideyy7/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3608-minimum-time-for-k-connected-components](https://github.com/mideyy7/leetcode/tree/main/3608-minimum-time-for-k-connected-components/) | Medium |
@@ -387,6 +388,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1514-path-with-maximum-probability](https://github.com/mideyy7/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/mideyy7/leetcode/tree/main/1786-number-of-restricted-paths-from-first-to-last-node/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/mideyy7/leetcode/tree/main/1912-design-movie-rental-system/) | Hard |
+| [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/mideyy7/leetcode/tree/main/3604-minimum-time-to-reach-destination-in-directed-graph/) | Medium |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/mideyy7/leetcode/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
@@ -462,6 +464,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0881-boats-to-save-people](https://github.com/mideyy7/leetcode/tree/main/0881-boats-to-save-people/) | Medium |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/mideyy7/leetcode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mideyy7/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/mideyy7/leetcode/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 ## Trie
@@ -532,6 +535,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1971-find-if-path-exists-in-graph](https://github.com/mideyy7/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/mideyy7/leetcode/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/mideyy7/leetcode/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
 | [2374-node-with-highest-edge-score](https://github.com/mideyy7/leetcode/tree/main/2374-node-with-highest-edge-score/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/mideyy7/leetcode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
