@@ -130,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mideyy7/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/mideyy7/leetcode/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -174,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0515-find-largest-value-in-each-tree-row](https://github.com/mideyy7/leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/mideyy7/leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -214,6 +216,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/mideyy7/leetcode/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/mideyy7/leetcode/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/mideyy7/leetcode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Binary Tree
@@ -229,6 +232,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0515-find-largest-value-in-each-tree-row](https://github.com/mideyy7/leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/mideyy7/leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -528,6 +532,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/mideyy7/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/mideyy7/leetcode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mideyy7/leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mideyy7/leetcode/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3608-minimum-time-for-k-connected-components](https://github.com/mideyy7/leetcode/tree/main/3608-minimum-time-for-k-connected-components/) | Medium |
 | [3613-minimize-maximum-component-cost](https://github.com/mideyy7/leetcode/tree/main/3613-minimize-maximum-component-cost/) | Medium |
