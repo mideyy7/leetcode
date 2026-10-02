@@ -173,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/mideyy7/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
+| [0450-delete-node-in-a-bst](https://github.com/mideyy7/leetcode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/mideyy7/leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/mideyy7/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0669-trim-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0669-trim-a-binary-search-tree/) | Medium |
@@ -237,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/mideyy7/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/mideyy7/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
+| [0450-delete-node-in-a-bst](https://github.com/mideyy7/leetcode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/mideyy7/leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/mideyy7/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0669-trim-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0669-trim-a-binary-search-tree/) | Medium |
@@ -542,6 +544,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0162-find-peak-element](https://github.com/mideyy7/leetcode/tree/main/0162-find-peak-element/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/mideyy7/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0450-delete-node-in-a-bst](https://github.com/mideyy7/leetcode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/mideyy7/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0669-trim-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
