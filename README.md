@@ -175,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/mideyy7/leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/mideyy7/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0669-trim-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/mideyy7/leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -201,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0515-find-largest-value-in-each-tree-row](https://github.com/mideyy7/leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/mideyy7/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0547-number-of-provinces](https://github.com/mideyy7/leetcode/tree/main/0547-number-of-provinces/) | Medium |
+| [0669-trim-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0684-redundant-connection](https://github.com/mideyy7/leetcode/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
@@ -237,6 +239,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/mideyy7/leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/mideyy7/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0669-trim-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/mideyy7/leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -540,6 +543,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0162-find-peak-element](https://github.com/mideyy7/leetcode/tree/main/0162-find-peak-element/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/mideyy7/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/mideyy7/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0669-trim-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/mideyy7/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/mideyy7/leetcode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
