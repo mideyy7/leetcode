@@ -130,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mideyy7/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
+| [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/mideyy7/leetcode/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mideyy7/leetcode/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
@@ -350,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0836-rectangle-overlap](https://github.com/mideyy7/leetcode/tree/main/0836-rectangle-overlap/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/mideyy7/leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2469-convert-the-temperature](https://github.com/mideyy7/leetcode/tree/main/2469-convert-the-temperature/) | Easy |
+| [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/mideyy7/leetcode/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mideyy7/leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3870-count-commas-in-range](https://github.com/mideyy7/leetcode/tree/main/3870-count-commas-in-range/) | Easy |
@@ -483,6 +485,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1433-check-if-a-string-can-break-another-string](https://github.com/mideyy7/leetcode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mideyy7/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/mideyy7/leetcode/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 ## Trie
