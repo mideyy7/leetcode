@@ -173,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/mideyy7/leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
+| [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -212,6 +213,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/mideyy7/leetcode/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/mideyy7/leetcode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
+| [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -224,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0437-path-sum-iii](https://github.com/mideyy7/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/mideyy7/leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mideyy7/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
+| [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -278,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/mideyy7/leetcode/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/mideyy7/leetcode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
+| [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -523,6 +527,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mideyy7/leetcode/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3608-minimum-time-for-k-connected-components](https://github.com/mideyy7/leetcode/tree/main/3608-minimum-time-for-k-connected-components/) | Medium |
 | [3613-minimize-maximum-component-cost](https://github.com/mideyy7/leetcode/tree/main/3613-minimize-maximum-component-cost/) | Medium |
+| [3831-median-of-a-binary-search-tree-level](https://github.com/mideyy7/leetcode/tree/main/3831-median-of-a-binary-search-tree-level/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
