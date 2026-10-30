@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mideyy7/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/mideyy7/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0198-house-robber](https://github.com/mideyy7/leetcode/tree/main/0198-house-robber/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/mideyy7/leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/mideyy7/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -102,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0090-subsets-ii](https://github.com/mideyy7/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mideyy7/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0162-find-peak-element](https://github.com/mideyy7/leetcode/tree/main/0162-find-peak-element/) | Medium |
+| [0198-house-robber](https://github.com/mideyy7/leetcode/tree/main/0198-house-robber/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0380-insert-delete-getrandom-o1](https://github.com/mideyy7/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/mideyy7/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
