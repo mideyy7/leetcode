@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0071-simplify-path](https://github.com/mideyy7/leetcode/tree/main/0071-simplify-path/) | Medium |
 | [0076-minimum-window-substring](https://github.com/mideyy7/leetcode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0079-word-search](https://github.com/mideyy7/leetcode/tree/main/0079-word-search/) | Medium |
+| [0091-decode-ways](https://github.com/mideyy7/leetcode/tree/main/0091-decode-ways/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/mideyy7/leetcode/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0125-valid-palindrome](https://github.com/mideyy7/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/mideyy7/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -68,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/mideyy7/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0063-unique-paths-ii](https://github.com/mideyy7/leetcode/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/mideyy7/leetcode/tree/main/0064-minimum-path-sum/) | Medium |
+| [0091-decode-ways](https://github.com/mideyy7/leetcode/tree/main/0091-decode-ways/) | Medium |
 | [0095-unique-binary-search-trees-ii](https://github.com/mideyy7/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mideyy7/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/mideyy7/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
