@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/mideyy7/leetcode/tree/main/0198-house-robber/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/mideyy7/leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0740-delete-and-earn](https://github.com/mideyy7/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/mideyy7/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/mideyy7/leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/mideyy7/leetcode/tree/main/1162-as-far-from-land-as-possible/) | Medium |
@@ -119,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/mideyy7/leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0695-max-area-of-island](https://github.com/mideyy7/leetcode/tree/main/0695-max-area-of-island/) | Medium |
+| [0740-delete-and-earn](https://github.com/mideyy7/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/mideyy7/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0769-max-chunks-to-make-sorted](https://github.com/mideyy7/leetcode/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/mideyy7/leetcode/tree/main/0804-unique-morse-code-words/) | Easy |
@@ -417,6 +419,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0387-first-unique-character-in-a-string](https://github.com/mideyy7/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/mideyy7/leetcode/tree/main/0389-find-the-difference/) | Easy |
 | [0621-task-scheduler](https://github.com/mideyy7/leetcode/tree/main/0621-task-scheduler/) | Medium |
+| [0740-delete-and-earn](https://github.com/mideyy7/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/mideyy7/leetcode/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/mideyy7/leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/mideyy7/leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
