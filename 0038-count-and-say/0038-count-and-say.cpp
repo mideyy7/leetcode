@@ -14,7 +14,7 @@ public:
                 next += curr[i];
                 i = j;
             }
-            curr = next;
+            curr = std::move(next);
         }
         return curr;
     }
