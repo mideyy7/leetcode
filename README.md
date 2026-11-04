@@ -774,5 +774,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0175-combine-two-tables](https://github.com/mideyy7/leetcode/tree/main/0175-combine-two-tables/) | Easy |
 | [0595-big-countries](https://github.com/mideyy7/leetcode/tree/main/0595-big-countries/) | Easy |
 <!---LeetCode Topics End-->
