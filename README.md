@@ -771,4 +771,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/mideyy7/leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0595-big-countries](https://github.com/mideyy7/leetcode/tree/main/0595-big-countries/) | Easy |
 <!---LeetCode Topics End-->
