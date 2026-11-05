@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0399-evaluate-division](https://github.com/mideyy7/leetcode/tree/main/0399-evaluate-division/) | Medium |
 | [0402-remove-k-digits](https://github.com/mideyy7/leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0434-number-of-segments-in-a-string](https://github.com/mideyy7/leetcode/tree/main/0434-number-of-segments-in-a-string/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/mideyy7/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/mideyy7/leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/mideyy7/leetcode/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0990-satisfiability-of-equality-equations](https://github.com/mideyy7/leetcode/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
@@ -382,6 +383,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/mideyy7/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/mideyy7/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0389-find-the-difference](https://github.com/mideyy7/leetcode/tree/main/0389-find-the-difference/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/mideyy7/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/mideyy7/leetcode/tree/main/0506-relative-ranks/) | Easy |
 | [0621-task-scheduler](https://github.com/mideyy7/leetcode/tree/main/0621-task-scheduler/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/mideyy7/leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -434,6 +436,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0380-insert-delete-getrandom-o1](https://github.com/mideyy7/leetcode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/mideyy7/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/mideyy7/leetcode/tree/main/0389-find-the-difference/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/mideyy7/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0621-task-scheduler](https://github.com/mideyy7/leetcode/tree/main/0621-task-scheduler/) | Medium |
 | [0740-delete-and-earn](https://github.com/mideyy7/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/mideyy7/leetcode/tree/main/0804-unique-morse-code-words/) | Easy |
@@ -470,6 +473,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/mideyy7/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/mideyy7/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/mideyy7/leetcode/tree/main/0506-relative-ranks/) | Easy |
 | [0621-task-scheduler](https://github.com/mideyy7/leetcode/tree/main/0621-task-scheduler/) | Medium |
 | [0743-network-delay-time](https://github.com/mideyy7/leetcode/tree/main/0743-network-delay-time/) | Medium |
@@ -492,6 +496,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/mideyy7/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/mideyy7/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0621-task-scheduler](https://github.com/mideyy7/leetcode/tree/main/0621-task-scheduler/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/mideyy7/leetcode/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1090-largest-values-from-labels](https://github.com/mideyy7/leetcode/tree/main/1090-largest-values-from-labels/) | Medium |
@@ -788,4 +793,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1148-article-views-i](https://github.com/mideyy7/leetcode/tree/main/1148-article-views-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/mideyy7/leetcode/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/mideyy7/leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/mideyy7/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 <!---LeetCode Topics End-->
