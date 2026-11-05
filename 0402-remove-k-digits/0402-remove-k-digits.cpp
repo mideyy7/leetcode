@@ -10,7 +10,7 @@ public:
             st.push_back(c);
         }
         st.resize(st.size() - k);
-        size_t i = st.find_first_not_of('0');
+        int i = st.find_first_not_of('0');
         if (i == string::npos) return "0";
         return st.substr(i);
     }
