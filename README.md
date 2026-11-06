@@ -165,6 +165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
+| [2848-points-that-intersect-with-cars](https://github.com/mideyy7/leetcode/tree/main/2848-points-that-intersect-with-cars/) | Easy |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/mideyy7/leetcode/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3427-sum-of-variable-length-subarrays](https://github.com/mideyy7/leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -469,6 +470,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2374-node-with-highest-edge-score](https://github.com/mideyy7/leetcode/tree/main/2374-node-with-highest-edge-score/) | Medium |
+| [2848-points-that-intersect-with-cars](https://github.com/mideyy7/leetcode/tree/main/2848-points-that-intersect-with-cars/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mideyy7/leetcode/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
@@ -721,6 +723,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/mideyy7/leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mideyy7/leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/mideyy7/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [2848-points-that-intersect-with-cars](https://github.com/mideyy7/leetcode/tree/main/2848-points-that-intersect-with-cars/) | Easy |
 | [3427-sum-of-variable-length-subarrays](https://github.com/mideyy7/leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
 | [3707-equal-score-substrings](https://github.com/mideyy7/leetcode/tree/main/3707-equal-score-substrings/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/mideyy7/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
