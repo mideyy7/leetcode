@@ -166,6 +166,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
+| [2747-count-zero-request-servers](https://github.com/mideyy7/leetcode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2848-points-that-intersect-with-cars](https://github.com/mideyy7/leetcode/tree/main/2848-points-that-intersect-with-cars/) | Easy |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/mideyy7/leetcode/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3427-sum-of-variable-length-subarrays](https://github.com/mideyy7/leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
@@ -412,6 +413,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1433-check-if-a-string-can-break-another-string](https://github.com/mideyy7/leetcode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mideyy7/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2747-count-zero-request-servers](https://github.com/mideyy7/leetcode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/mideyy7/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3608-minimum-time-for-k-connected-components](https://github.com/mideyy7/leetcode/tree/main/3608-minimum-time-for-k-connected-components/) | Medium |
@@ -471,6 +473,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2374-node-with-highest-edge-score](https://github.com/mideyy7/leetcode/tree/main/2374-node-with-highest-edge-score/) | Medium |
+| [2747-count-zero-request-servers](https://github.com/mideyy7/leetcode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2848-points-that-intersect-with-cars](https://github.com/mideyy7/leetcode/tree/main/2848-points-that-intersect-with-cars/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/mideyy7/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -794,6 +797,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/mideyy7/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/mideyy7/leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mideyy7/leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [2747-count-zero-request-servers](https://github.com/mideyy7/leetcode/tree/main/2747-count-zero-request-servers/) | Medium |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
