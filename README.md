@@ -164,6 +164,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mideyy7/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/mideyy7/leetcode/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2146-k-highest-ranked-items-within-a-price-range](https://github.com/mideyy7/leetcode/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
@@ -345,6 +346,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1319-number-of-operations-to-make-network-connected](https://github.com/mideyy7/leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/mideyy7/leetcode/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/mideyy7/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2146-k-highest-ranked-items-within-a-price-range](https://github.com/mideyy7/leetcode/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/mideyy7/leetcode/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/mideyy7/leetcode/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/mideyy7/leetcode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -387,6 +389,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1162-as-far-from-land-as-possible](https://github.com/mideyy7/leetcode/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/mideyy7/leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/mideyy7/leetcode/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [2146-k-highest-ranked-items-within-a-price-range](https://github.com/mideyy7/leetcode/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mideyy7/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mideyy7/leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Sorting
@@ -414,6 +417,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1433-check-if-a-string-can-break-another-string](https://github.com/mideyy7/leetcode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mideyy7/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/mideyy7/leetcode/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
+| [2146-k-highest-ranked-items-within-a-price-range](https://github.com/mideyy7/leetcode/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/mideyy7/leetcode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -509,6 +513,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/mideyy7/leetcode/tree/main/1786-number-of-restricted-paths-from-first-to-last-node/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/mideyy7/leetcode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/mideyy7/leetcode/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
+| [2146-k-highest-ranked-items-within-a-price-range](https://github.com/mideyy7/leetcode/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/mideyy7/leetcode/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/mideyy7/leetcode/tree/main/3604-minimum-time-to-reach-destination-in-directed-graph/) | Medium |
