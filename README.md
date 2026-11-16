@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mideyy7/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2409-count-days-spent-together](https://github.com/mideyy7/leetcode/tree/main/2409-count-days-spent-together/) | Easy |
+| [2452-words-within-two-edits-of-dictionary](https://github.com/mideyy7/leetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/mideyy7/leetcode/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/mideyy7/leetcode/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mideyy7/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2146-k-highest-ranked-items-within-a-price-range](https://github.com/mideyy7/leetcode/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
+| [2452-words-within-two-edits-of-dictionary](https://github.com/mideyy7/leetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/mideyy7/leetcode/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -616,6 +618,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0386-lexicographical-numbers](https://github.com/mideyy7/leetcode/tree/main/0386-lexicographical-numbers/) | Medium |
+| [2452-words-within-two-edits-of-dictionary](https://github.com/mideyy7/leetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
