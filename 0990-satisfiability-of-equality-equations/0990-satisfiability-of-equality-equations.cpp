@@ -1,73 +1,43 @@
 class DSU {
 private:
-    vector<int> parent_, rank_;
+    vector<int> parent_;
+    vector<int> size_;
 public:
-    DSU(int n) {
-        parent_.resize(n);
+    explicit DSU(int n) : parent_(n), size_(n, 1) {
         iota(parent_.begin(), parent_.end(), 0);
-        rank_.assign(n, 0);
     }
-
     int find(int x) {
-        if (parent_[x] != x) {
-            parent_[x] = find(parent_[x]);
-        }
+        if (parent_[x] != x) parent_[x] = find(parent_[x]);
         return parent_[x];
     }
-
-    void unite(int a, int b) {
-        int u = find(a);
-        int v = find(b);
-        if (u == v) return;
-        if (rank_[u] < rank_[v]) {
-            parent_[u] = v;
-        } else if (rank_[v] < rank_[u]) {
-            parent_[v] = u;
-        } else {
-            parent_[v] = u;
-            rank_[u]++;
-        }
+    bool unite(int u, int v) {
+        int u_par = find(u);
+        int v_par = find(v);
+        if (u_par == v_par) return false;
+        if (size_[u_par] < size_[v_par]) swap(u_par, v_par);
+        parent_[v_par] = u_par;
+        size_[u_par] += size_[v_par];
+        return true; 
     }
 };
-
-
-
-
-
 class Solution {
 public:
     bool equationsPossible(vector<string>& equations) {
         DSU dsu(26);
-        vector<int> visited(26, 0);
-        for (string& equation : equations) {
-            char a = equation[0], s = equation[1], b = equation[3];
-            int u = a - 'a', v = b - 'a';
-            if (s == '=') dsu.unite(u,v);
+        for(string& equation: equations) {
+            char a = equation[0], b = equation[3], x = equation[1];
+            if (x == '=') {
+                dsu.unite(a - 'a', b - 'a');
+            }  
         }
-        for (string& equation : equations) {
-            char a = equation[0], s = equation[1], b = equation[3];
-            int u = a - 'a', v = b - 'a';
-            if (s == '!' && (dsu.find(u) == dsu.find(v))) return false;
+
+        for(string& equation: equations) {
+            char a = equation[0], b = equation[3], x = equation[1];
+            if (x == '!') {
+                if (dsu.find(a - 'a') == dsu.find(b - 'a')) return false;
+            }  
         }
         return true;
-        /*
-
-         destructor {a, sign, b} = v[0], v[1], v[3]
-
-         set to track visited
-
-         check visited for a , b <- flag use &&
-
-         flag is false
-         if sign is ! add both to visited
-         if sign is = unite both
-
-         flag is true
-         check for equality of parent for = and opposite for !
-         if it breaks return false
-
-         return true after all
-        */
-        
+         
     }
 };
