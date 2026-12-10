@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mideyy7/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
+| [2381-shifting-letters-ii](https://github.com/mideyy7/leetcode/tree/main/2381-shifting-letters-ii/) | Medium |
 | [2409-count-days-spent-together](https://github.com/mideyy7/leetcode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/mideyy7/leetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/mideyy7/leetcode/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
@@ -174,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mideyy7/leetcode/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2146-k-highest-ranked-items-within-a-price-range](https://github.com/mideyy7/leetcode/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/mideyy7/leetcode/tree/main/2353-design-a-food-rating-system/) | Medium |
+| [2381-shifting-letters-ii](https://github.com/mideyy7/leetcode/tree/main/2381-shifting-letters-ii/) | Medium |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/mideyy7/leetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mideyy7/leetcode/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/mideyy7/leetcode/tree/main/2541-minimum-operations-to-make-array-equal-ii/) | Medium |
@@ -764,6 +766,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1480-running-sum-of-1d-array](https://github.com/mideyy7/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mideyy7/leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/mideyy7/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [2381-shifting-letters-ii](https://github.com/mideyy7/leetcode/tree/main/2381-shifting-letters-ii/) | Medium |
 | [2848-points-that-intersect-with-cars](https://github.com/mideyy7/leetcode/tree/main/2848-points-that-intersect-with-cars/) | Easy |
 | [3427-sum-of-variable-length-subarrays](https://github.com/mideyy7/leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
 | [3707-equal-score-substrings](https://github.com/mideyy7/leetcode/tree/main/3707-equal-score-substrings/) | Easy |
