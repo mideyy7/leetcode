@@ -882,4 +882,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2396-strictly-palindromic-number](https://github.com/mideyy7/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
+## Shell
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0195-tenth-line](https://github.com/mideyy7/leetcode/tree/main/0195-tenth-line/) | Easy |
 <!---LeetCode Topics End-->
